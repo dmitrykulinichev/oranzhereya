@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- ===== ЛЕГЕНДА ===== -->
+    <mxCell id="leg1" value="Фізична особа (бенефіціар)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="30" y="30" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="leg2" value="Юридична особа (КУА / КІФ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="30" y="76" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="leg3" value="Юридична особа (замовник / девелопер)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="30" y="122" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="leg4" value="Об'єкт будівництва / покупець" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="30" y="168" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="leg5" value="Власник землі" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="30" y="214" width="200" height="36" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 1: БЕНЕФІЦІАРИ (верхній рівень) ===== -->
+
+    <!-- Солоп -->
+    <mxCell id="solop" value="&lt;b&gt;СОЛОП Олександр А.&lt;/b&gt;&#xa;КБВ КУА &quot;Інвест. дім&quot; (58,5%)&#xa;Контролює всю ліву гілку" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="350" y="40" width="230" height="60" as="geometry" />
+    </mxCell>
+
+    <!-- Кучер -->
+    <mxCell id="kucher" value="&lt;b&gt;КУЧЕР Сергій&lt;/b&gt;&#xa;Ймовірний бенефіціар ~50%&#xa;Edelburg Development&#xa;(колишній голова ДАБІ Київ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;strokeDashArray=5 3;" vertex="1" parent="1">
+      <mxGeometry x="820" y="30" width="220" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- Черновецький -->
+    <mxCell id="chern" value="&lt;b&gt;ЧЕРНОВЕЦЬКИЙ Степан Л.&lt;/b&gt;&#xa;Ймовірний бенефіціар ~50%&#xa;Edelburg Development&#xa;(син ексмера Києва)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;strokeDashArray=5 3;" vertex="1" parent="1">
+      <mxGeometry x="1060" y="30" width="220" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- Примітка про ймовірність -->
+    <mxCell id="note1" value="⚠️ Дані щодо Кучера та Черновецького — за матеріалами Економічної Правди (грудень 2020).&#xa;Офіційно не підтверджено. Пунктир = неверифікований зв'язок." style="text;html=1;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="820" y="116" width="460" height="44" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 2: КУА / УПРАВЛІННЯ ===== -->
+
+    <!-- КУА Інвестиційний дім -->
+    <mxCell id="kua" value="&lt;b&gt;ТОВ &quot;КУА &quot;ІНВЕСТИЦІЙНИЙ ДІМ&quot;&lt;/b&gt;&#xa;ЄДРПОУ: 41337776&#xa;Директор: Стадник Б.М.&#xa;Управляє 14 КІФами" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="300" y="180" width="240" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- Edelburg Development -->
+    <mxCell id="edelburg" value="&lt;b&gt;ТОВ &quot;ЕДЕЛЬБУРГ ДЕВЕЛОПМЕНТ&quot;&lt;/b&gt;&#xa;ЄДРПОУ: 35466539&#xa;Директор: Левцов С.В.&#xa;Виторг 2024: 17,7 млн грн" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="870" y="180" width="240" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 3: КІФи ===== -->
+
+    <!-- КІФ Капітал 2021 -->
+    <mxCell id="kif2021" value="&lt;b&gt;АТ КІФ &quot;КАПІТАЛ 2021&quot;&lt;/b&gt;&#xa;ЄДРПОУ: 44396457 | ЄДРІСІ: 13301300&#xa;Первісний інвестор&#xa;Продавець права вимоги" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="160" y="340" width="240" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- КІФ Спрінт-Капітал -->
+    <mxCell id="sprint" value="&lt;b&gt;АТ &quot;ЗНВКІФ СПРІНТ-КАПІТАЛ&quot;&lt;/b&gt;&#xa;Засновник ТОВ &quot;ЦЕНТАУРУС&quot;&#xa;Підконтрольний Солопу&#xa;вул. Польова, 24Д" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="440" y="340" width="240" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 4: ЗАМОВНИК БУДІВНИЦТВА ===== -->
+
+    <!-- Центаурус -->
+    <mxCell id="centaurus" value="&lt;b&gt;ТОВ &quot;ЦЕНТАУРУС&quot;&lt;/b&gt;&#xa;ЄДРПОУ: 43931170&#xa;Замовник будівництва ЖК &quot;Оранжерея&quot;&#xa;Бенефіціар 50%: Аполлонова М.В.&#xa;Договір комплексної забудови з ВІКТОРІЄЮ від 20.04.2021" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="540" y="500" width="280" height="84" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 5: ЗЕМЛЯ ===== -->
+
+    <!-- ПрАТ Вікторія -->
+    <mxCell id="victoria" value="&lt;b&gt;ПрАТ &quot;ВІКТОРІЯ&quot;&lt;/b&gt;&#xa;ЄДРПОУ: 01564785&#xa;Власник землі (орендодавець КМР)&#xa;Договір оренди: 3 ділянки, ~3,06 га&#xa;Строк оренди: до ~листопада 2027 р. ⚠️" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="870" y="500" width="280" height="84" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ГРУПА 6: ПОКУПЕЦЬ / ДОГОВОРИ ===== -->
+
+    <!-- КІФ як продавець (договір відступлення) -->
+    <mxCell id="buyer" value="&lt;b&gt;ПОКУПЕЦЬ (фізична особа)&lt;/b&gt;&#xa;Новий інвестор за Договором відступлення&#xa;та Додатковою угодою&#xa;Отримує право вимоги до Центауруса" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="160" y="660" width="280" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- ЖК Оранжерея (об'єкт) -->
+    <mxCell id="jk" value="&lt;b&gt;ЖК &quot;ОРАНЖЕРЕЯ&quot;&lt;/b&gt;&#xa;вул. Миколи Василенка, 2, Київ&#xa;Секції 1–2: будуються (Q2 2026)&#xa;Секції 3–6: не розпочато ⚠️" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="540" y="660" width="280" height="72" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ЗОВНІШНІ СТОРОНИ ===== -->
+
+    <!-- КМР -->
+    <mxCell id="kmr" value="&lt;b&gt;Київська міська рада&lt;/b&gt;&#xa;Орендодавець земельної ділянки&#xa;(договір з ПрАТ ВІКТОРІЯ, 2012)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="1100" y="500" width="220" height="60" as="geometry" />
+    </mxCell>
+
+    <!-- ===== З'ЄДНАННЯ — КОРПОРАТИВНИЙ КОНТРОЛЬ ===== -->
+
+    <!-- Солоп → КУА -->
+    <mxCell id="e1" value="58,5% власності" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c8ebf;strokeWidth=2;fontStyle=1;fontSize=10;" edge="1" source="solop" target="kua" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- КУА → КІФ Капітал 2021 -->
+    <mxCell id="e2" value="управляє" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#82b366;strokeWidth=2;fontSize=10;" edge="1" source="kua" target="kif2021" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- КУА → КІФ Спрінт-Капітал -->
+    <mxCell id="e3" value="управляє" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#82b366;strokeWidth=2;fontSize=10;" edge="1" source="kua" target="sprint" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- КІФ Спрінт → Центаурус -->
+    <mxCell id="e4" value="засновник" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d6b656;strokeWidth=2;fontSize=10;" edge="1" source="sprint" target="centaurus" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Edelburg → Центаурус -->
+    <mxCell id="e5" value="засновник" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d6b656;strokeWidth=2;fontSize=10;" edge="1" source="edelburg" target="centaurus" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Кучер → Edelburg (пунктир) -->
+    <mxCell id="e6" value="~50%? (неверифіковано)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;fontSize=10;" edge="1" source="kucher" target="edelburg" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Черновецький → Edelburg (пунктир) -->
+    <mxCell id="e7" value="~50%? (неверифіковано)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;fontSize=10;" edge="1" source="chern" target="edelburg" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ===== З'ЄДНАННЯ — ДОГОВІРНІ ===== -->
+
+    <!-- КІФ 2021 → Покупець: Договір відступлення -->
+    <mxCell id="e8" value="&lt;b&gt;Договір відступлення&lt;/b&gt;&#xa;права вимоги&#xa;(Крок 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;fontSize=10;" edge="1" source="kif2021" target="buyer" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Покупець → Центаурус: Додаткова угода -->
+    <mxCell id="e9" value="&lt;b&gt;Додаткова угода&lt;/b&gt;&#xa;(заміна сторони, Крок 2)&#xa;Покупець = Інвестор" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;fontSize=10;" edge="1" source="buyer" target="centaurus" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="300" y="760" />
+          <mxPoint x="300" y="780" />
+          <mxPoint x="680" y="780" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- Центаурус → ЖК -->
+    <mxCell id="e10" value="будує" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d6b656;strokeWidth=2;fontSize=10;" edge="1" source="centaurus" target="jk" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Вікторія → ЖК: земля -->
+    <mxCell id="e11" value="земельна ділянка&#xa;(договір оренди)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;fontSize=10;" edge="1" source="victoria" target="jk" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Центаурус → Вікторія: договір забудови -->
+    <mxCell id="e12" value="договір комплексної&#xa;забудови (20.04.2021)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=1;dashed=1;fontSize=10;" edge="1" source="centaurus" target="victoria" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- КМР → Вікторія -->
+    <mxCell id="e13" value="орендодавець" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=1;fontSize=10;" edge="1" source="kmr" target="victoria" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ПІДПИСИ ГРУП ===== -->
+    <mxCell id="grp1" value="БЕНЕФІЦІАРИ" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+      <mxGeometry x="580" y="16" width="160" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="grp2" value="УПРАВЛІННЯ АКТИВАМИ" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+      <mxGeometry x="300" y="160" width="240" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="grp3" value="КІФи (венчурні фонди)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+      <mxGeometry x="220" y="320" width="420" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="grp4" value="ЗАМОВНИК / ДЕВЕЛОПЕР" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+      <mxGeometry x="540" y="480" width="280" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="grp5" value="ДОГОВІРНИЙ РІВЕНЬ (ПОКУПЕЦЬ)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+      <mxGeometry x="160" y="640" width="420" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- ===== ПОПЕРЕДЖЕННЯ ===== -->
+    <mxCell id="warn1" value="🔴 Всі сторони договорів (КІФ-продавець, КІФ-засновник, Замовник-будівельник)&#xa;фактично контролюються однією групою. Незалежного захисника інтересів покупця немає." style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="160" y="790" width="700" height="44" as="geometry" />
+    </mxCell>
+
+    <mxCell id="warn2" value="⚠️ Договір оренди землі (ПрАТ ВІКТОРІЯ) спливає ~листопад 2027 р.&#xa;Строк забудови за договором порушений на 8 років (мав бути до 2015 р.)" style="text;html=1;strokeColor=#9673a6;fillColor=#e1d5e7;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="870" y="620" width="450" height="44" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>
